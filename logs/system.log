@@ -1,0 +1,56 @@
+2026-01-08 05:11:39,392 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 05:17:15,901 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 05:17:24,487 | INFO | ssh restart successfully
+2026-01-08 05:18:03,933 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 05:18:11,307 | INFO | ssh restart successfully
+2026-01-08 05:19:39,599 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 05:19:45,940 | INFO | ssh restart successfully
+2026-01-08 05:27:33,590 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 05:27:39,692 | INFO | ssh restart successfully
+2026-01-08 07:39:15,983 | ERROR | fake_service_test is DOWN. Attempting restart.
+2026-01-08 07:40:49,051 | ERROR | fake_service_test is DOWN. Attempting restart.
+2026-01-08 07:41:35,483 | ERROR | fake_service_test is DOWN. Attempting restart.
+2026-01-08 07:44:20,958 | ERROR | fake_service_test is DOWN. Attempting restart.
+2026-01-08 07:45:11,346 | ERROR | fake_service_test is DOWN. Attempting restart.
+2026-01-08 08:22:17,902 | ERROR | fake_service_test is DOWN. Attempting restart.
+2026-01-08 08:28:14,189 | ERROR | fake_service_test is DOWN. Attempting restart.
+2026-01-08 08:30:23,291 | ERROR | fake_service_test is DOWN. Attempting restart.
+2026-01-08 08:30:43,855 | ERROR | CRITICAL: fake_service_test is DOWN and auto-remediation FAILED.
+2026-01-08 08:42:18,753 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:42:41,584 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:43:20,320 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:44:28,985 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:44:35,611 | INFO | ssh restart successfully
+2026-01-08 08:52:20,341 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:52:29,403 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:52:40,408 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:52:49,453 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:53:00,458 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:53:09,546 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:53:20,551 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:53:29,607 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:53:40,618 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:53:49,679 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:54:00,686 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:54:09,748 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:54:20,754 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:54:29,879 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:54:40,899 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:54:49,951 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:55:00,958 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:55:10,007 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:55:21,013 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:55:30,058 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:55:41,062 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:55:50,104 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:56:01,112 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:56:10,220 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:56:21,245 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:56:30,300 | ERROR | CRITICAL: ssh is DOWN and auto-remediation FAILED.
+2026-01-08 08:56:41,306 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:56:43,951 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:56:47,044 | INFO | ssh restart successfully
+2026-01-08 08:56:58,053 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:57:01,125 | INFO | ssh restart successfully
+2026-01-08 08:57:23,139 | ERROR | ssh is DOWN. Attempting restart.
+2026-01-08 08:57:26,187 | INFO | ssh restart successfully

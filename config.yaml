@@ -1,0 +1,11 @@
+email:
+  enabled: true
+  smtp_server: smtp.gmail.com
+  port: 587
+  sender: xyz@gmail.com
+  password: 1234
+  receiver: xyz@gmail.com
+
+slack:
+  enabled: true
+  webhook_url: https://hooks.slack.com/services/XXXX
